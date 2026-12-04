@@ -35,6 +35,7 @@ Sites and platforms that offer content across multiple countries:
 - [Plex](https://www.plex.tv/) - Free movies and TV shows section
 - [Peacock Free Tier](https://www.peacocktv.com/) - Limited free content tier
 - [Tubi](https://tubitv.com/) - Free movies and TV shows with ads
+- [VidBox](https://vidboxtv.app/) - Guide to full movies, documentaries, kids shows and live TV that rights holders upload to their own YouTube channels, played in YouTube's official player; no registration, in English, [Spanish](https://vidboxtv.app/es/) and [French](https://vidboxtv.app/fr/)
 
 ## By Country/Language
 
